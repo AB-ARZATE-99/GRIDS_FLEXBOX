@@ -1,0 +1,13 @@
+.contenedor-grid {
+    display: grid;
+    /* Aquí está la magia: divide el espacio en 3 columnas iguales */
+    grid-template-columns: 1fr 1fr 1fr; 
+    gap: 10px;
+}
+
+.caja {
+    background-color: orange;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
